@@ -1,0 +1,56 @@
+project:
+  name: "End-to-End Revenue Intelligence & Customer Retention System"
+  random_seed: 42
+
+paths:
+  raw_data: "data/raw/online_retail_II.csv"
+  database: "data/processed/revenue_warehouse.db"
+  artifacts_dir: "data/processed"
+  exports_dir: "data/processed/exports"
+
+cleaning:
+  non_product_codes:
+    - "POST"
+    - "D"
+    - "AMAZONFEE"
+    - "M"
+    - "BANK CHARGES"
+    - "DOT"
+    - "CRUK"
+    - "S"
+    - "B"
+    - "ADJUST"
+    - "ADJUST2"
+  winsor_quantile: 0.995
+
+temporal:
+  churn_window_days: 90
+  active_window_days: 180
+  purge_gap_days: 90
+  training_cutoffs:
+    - "2010-12-09"
+    - "2011-01-08"
+    - "2011-02-07"
+    - "2011-03-09"
+    - "2011-04-08"
+    - "2011-05-08"
+    - "2011-06-07"
+  test_cutoff: "2011-09-09"
+
+forecasting:
+  horizon_weeks: 12
+  seasonal_periods: 52
+
+clv:
+  horizon_months: 12
+  monthly_discount_rate: 0.01
+  penalizer_coef: 0.001
+
+rfm:
+  n_clusters: 5
+
+decision:
+  default_budget: 2115.0
+  cost_per_contact: 15.0
+  success_rate: 0.20
+  churn_prob_threshold: 0.50
