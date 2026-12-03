@@ -1,0 +1,4 @@
+Model,ROC-AUC,PR-AUC,Precision@10%,Recall@10%,F1,Brier,TP,FP,FN,TN
+Recency rule (baseline),0.8165,0.8265,0.9104,0.1627,0.6059,,176,30,199,265
+Logistic Regression,0.7382,0.7526,0.8955,0.16,0.5401,0.2386,155,44,220,251
+Random Forest,0.7192,0.7344,0.791,0.1413,0.5415,0.2672,160,56,215,239

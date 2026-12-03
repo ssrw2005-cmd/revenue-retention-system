@@ -1,0 +1,16 @@
+feature,importance
+total_revenue,1.2002
+avg_order_value,0.4523
+avg_items_per_order,0.4187
+tenure_days,0.3544
+n_orders,0.3489
+gap_ratio,0.3039
+recency_days,0.2145
+n_unique_products,0.1573
+mean_gap_days,0.1294
+weekend_share,0.0891
+revenue_trend,0.0819
+cancel_rate,0.0515
+is_uk,0.0455
+orders_90d,0.03
+std_gap_days,0.0003

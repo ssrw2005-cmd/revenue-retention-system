@@ -1,0 +1,5 @@
+Strategy,Churners captured (%),Revenue at risk covered (£),Net expected value (£)
+Random selection,10.4,22764.4,3547.88
+Highest recency (rule),16.3,13652.94,1725.59
+Highest churn probability,16.0,17064.6,2407.92
+Highest expected retention value (proposed),9.1,45953.9,8185.78
